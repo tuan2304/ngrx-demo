@@ -1,0 +1,21 @@
+<div class="container">
+  <div class="bar">@for (item of addProduct$ | async; track item.id) {
+    <mat-card class="example-card" appearance="outlined">
+      <mat-card-header>
+        <div mat-card-avatar class="example-header-image"></div>
+        <mat-card-title>{{ item.name }}</mat-card-title>
+        <mat-card-subtitle>{{ item.price }}</mat-card-subtitle>
+      </mat-card-header>
+      <img mat-card-image src="{{item.imageUrl}}" alt="Photo of a Shiba Inu">
+      <mat-card-content>
+        <p>
+          {{ item.description }}
+        </p>
+      </mat-card-content>
+      <mat-card-actions>
+        <button mat-button (click)="deleteProduct(item.id)">BUY</button>
+        <button mat-button>Cart</button>
+      </mat-card-actions>
+    </mat-card>
+  }</div>
+</div>

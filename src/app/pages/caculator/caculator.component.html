@@ -1,0 +1,32 @@
+<div class="container">
+  <div class="calculator">
+    <input class="display" [formControl]="display" readonly/>
+
+    <div class="buttons">
+      <button class="func" (click)="clearAll()">AC</button>
+      <button class="func" (click)="toggleSign()">±</button>
+      <button class="func" (click)="percent()">%</button>
+      <button class="op" (click)="pressOperator('/')">÷</button>
+
+      <button (click)="pressDigit('7')">7</button>
+      <button (click)="pressDigit('8')">8</button>
+      <button (click)="pressDigit('9')">9</button>
+      <button class="op" (click)="pressOperator('*')">×</button>
+
+      <button (click)="pressDigit('4')">4</button>
+      <button (click)="pressDigit('5')">5</button>
+      <button (click)="pressDigit('6')">6</button>
+      <button class="op" (click)="pressOperator('-')">−</button>
+
+      <button (click)="pressDigit('1')">1</button>
+      <button (click)="pressDigit('2')">2</button>
+      <button (click)="pressDigit('3')">3</button>
+      <button class="op plus" (click)="pressOperator('+')">+</button>
+
+      <button class="zero" (click)="pressDigit('0')">0</button>
+      <button (click)="pressDot()">.</button>
+      <button class="back" (click)="backspace()">clear</button>
+      <button class="op" (click)="pressEqual()">=</button>
+    </div>
+  </div>
+</div>
